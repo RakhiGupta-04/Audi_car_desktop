@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    text-align: right;
+    position: relative;    
+}
+.image{
+    width: 100%;
+    height: 100vh;
+    background-image: url(Images/car-back.png);
+    background-size: cover;
+}
+.content{
+    width: 60%;
+    color: white;
+    margin-top: 30px;
+    margin-right: 50px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: transparent;
+    padding-right: 10px;
+}
+h1{
+    font-size: 40px;
+}
+p{
+    font-size: 20px;
+}
+@media (min-width: 1300px) {
+    .content{
+        padding-right: 100px;
+    }
+    h1{
+        font-size: 100px;
+    }
+    p{
+        font-size: 50px;
+    }
+}
